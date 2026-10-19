@@ -1,0 +1,17 @@
+{
+  "name": "nebula-rush-tools",
+  "private": true,
+  "type": "module",
+  "description": "Ferramentas em TypeScript do Nebula Rush: efeitos sonoros e site de políticas.",
+  "scripts": {
+    "sfx": "tsc -p tools && node tools/dist/sfx.js",
+    "site:build": "tsc -p site",
+    "site:check": "tsc -p site --noEmit",
+    "site:serve": "npm run site:build && npx -y http-server site -p 4325 -c-1",
+    "check": "tsc -p tools --noEmit && tsc -p site --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}

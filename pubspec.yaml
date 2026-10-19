@@ -1,0 +1,72 @@
+name: nebula_rush
+description: "Nebula Rush — jogo de naves (shoot 'em up vertical) da Enter Teiment."
+publish_to: 'none'
+
+# versão (nome) + número do build. Suba o número a cada envio para as lojas.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.6
+  audioplayers: ^6.8.1
+  google_mobile_ads: ^9.1.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_native_splash: ^2.4.8
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sfx/
+
+  # Sora — a mesma fonte do Spiral Rush e do Serpent Rush (licença OFL).
+  fonts:
+    - family: Sora
+      fonts:
+        - asset: assets/fonts/Sora_400Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Sora_600SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Sora_700Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Sora_800ExtraBold.ttf
+          weight: 800
+
+# Ícones gerados a partir de assets/brand (crie com: flutter test tool/generate_brand_test.dart)
+#   dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/brand/icon-1024.png
+  remove_alpha_ios: true
+  background_color_ios: "#070A14"
+  adaptive_icon_background: "#070A14"
+  adaptive_icon_foreground: assets/brand/icon-foreground.png
+  adaptive_icon_monochrome: assets/brand/icon-monochrome.png
+  min_sdk_android: 23
+  web:
+    generate: true
+    image_path: assets/brand/icon-1024.png
+    background_color: "#070A14"
+    theme_color: "#070A14"
+
+# Tela de abertura nativa no fundo da marca.
+#   dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#070A14"
+  image: assets/brand/splash.png
+  android_12:
+    color: "#070A14"
+    image: assets/brand/splash.png
+  web: false
+  fullscreen: true

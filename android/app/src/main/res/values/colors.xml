@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fundo Noite da marca: evita o clarão branco entre a splash e o jogo. -->
+    <color name="nebula_bg">#070A14</color>
+    <!-- Fundo do ícone adaptativo (flutter_launcher_icons). -->
+    <color name="ic_launcher_background">#070A14</color>
+</resources>

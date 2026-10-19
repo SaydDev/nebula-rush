@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seus dados · Nebula Rush</title>
+    <meta name="description" content="Como apagar o progresso do Nebula Rush e controlar os dados de anúncios." />
+    <link rel="icon" href="icon.png" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="js/config.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a class="brand" href="./">
+          <img src="icon.png" alt="" />
+          <span>Nebula Rush<small data-fill="developer">Enter Teiment</small></span>
+        </a>
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-set="pt" aria-pressed="true">Português</button>
+          <button type="button" data-set="en" aria-pressed="false">English</button>
+        </div>
+      </header>
+      <div class="setup-warning" role="note">
+        Configuração pendente: preencha o e-mail de contato em <code>site/src/config.ts</code> (e rode <code>npm run site:build</code>) antes de publicar.
+      </div>
+
+      <article data-lang="pt">
+        <h1>Seus dados no Nebula Rush</h1>
+        <p class="muted">Última atualização: <span data-fill="updated"></span></p>
+
+        <div class="summary">
+          <strong>Não existe conta no Nebula Rush.</strong>
+          <p>O jogo funciona offline e não envia seu progresso para nós — por isso não há conta para excluir. Tudo o que é seu fica no aparelho.</p>
+        </div>
+
+        <h2>Apagar o progresso</h2>
+        <ol>
+          <li>Abra o jogo e vá em <strong>Ajustes</strong>.</li>
+          <li>Toque em <strong>Apagar progresso</strong> e toque de novo para confirmar.</li>
+        </ol>
+        <p>Isso apaga moedas, naves, melhorias, fases liberadas e recordes. Desinstalar o jogo também apaga tudo. (O backup do Android, se estiver ligado, fica na sua conta do Google Drive e é controlado por você.)</p>
+
+        <h2>Dados de anúncios</h2>
+        <ul>
+          <li><strong>Android</strong>: Configurações → Google → Anúncios (ou Privacidade → Anúncios) → <em>Excluir ID de publicidade</em> ou <em>Redefinir</em>.</li>
+          <li><strong>iPhone</strong>: Ajustes → Privacidade e Segurança → Rastreamento → desative para o Nebula Rush.</li>
+          <li><strong>No jogo</strong>: Ajustes → Sobre → <em>Privacidade dos anúncios</em> (aparece nas regiões em que a lei exige o formulário).</li>
+          <li>Para ver e controlar o que o Google associou a você: <a href="https://myadcenter.google.com" rel="noopener">Minha Central de Anúncios</a>.</li>
+        </ul>
+
+        <h2>Dúvidas ou pedidos</h2>
+        <p>Escreva para <a data-fill="email" href="#">[e-mail de contato]</a>. Respondemos em até 15 dias.</p>
+      </article>
+
+      <article data-lang="en">
+        <h1>Your data in Nebula Rush</h1>
+        <p class="muted">Last updated: <span data-fill="updated"></span></p>
+
+        <div class="summary">
+          <strong>There are no accounts in Nebula Rush.</strong>
+          <p>The game works offline and doesn’t send your progress to us — so there is no account to delete. Everything that’s yours stays on your device.</p>
+        </div>
+
+        <h2>Erase your progress</h2>
+        <ol>
+          <li>Open the game and go to <strong>Settings</strong>.</li>
+          <li>Tap <strong>Erase progress</strong> and tap again to confirm.</li>
+        </ol>
+        <p>This erases coins, ships, upgrades, unlocked stages and records. Uninstalling the game also erases everything. (Android backup, if on, lives in your Google Drive account and is controlled by you.)</p>
+
+        <h2>Ad data</h2>
+        <ul>
+          <li><strong>Android</strong>: Settings → Google → Ads (or Privacy → Ads) → <em>Delete advertising ID</em> or <em>Reset</em>.</li>
+          <li><strong>iPhone</strong>: Settings → Privacy &amp; Security → Tracking → turn it off for Nebula Rush.</li>
+          <li><strong>In the game</strong>: Settings → About → <em>Ad privacy</em> (shown in regions where the law requires the form).</li>
+          <li>To see and control what Google associated with you: <a href="https://myadcenter.google.com" rel="noopener">My Ad Center</a>.</li>
+        </ul>
+
+        <h2>Questions or requests</h2>
+        <p>Write to <a data-fill="email" href="#">[contact email]</a>. We reply within 15 days.</p>
+      </article>
+    </main>
+    <script src="js/site.js"></script>
+  </body>
+</html>

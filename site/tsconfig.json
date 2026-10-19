@@ -1,0 +1,15 @@
+{
+  // Os .ts de site/src viram site/js/config.js e site/js/site.js (scripts clássicos, sem bundler).
+  "compilerOptions": {
+    "target": "ES2019",
+    "lib": ["ES2019", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "rootDir": "src",
+    "outDir": "js",
+    "removeComments": false,
+    "skipLibCheck": true,
+    "types": []
+  },
+  "include": ["src/*.ts"]
+}
